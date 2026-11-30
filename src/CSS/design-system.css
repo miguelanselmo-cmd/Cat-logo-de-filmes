@@ -24,6 +24,10 @@
     color: #b3b3b3;
 }
 
+body{
+    background-color: #8c1b21;
+}
+
 .cat-filmes,
 footer table {
     width: 100%;
@@ -41,7 +45,7 @@ footer table {
     color: #ffffff;
     font-weight: bold;
     text-transform: uppercase;
-    font-size: 0.9rem;
+    font-size: 1.3rem;
     letter-spacing: 1px;
     padding: 16px 12px;
     text-align: center;
@@ -66,7 +70,7 @@ footer table tr:hover {
     height: 450px;
     object-fit: cover;
     border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.345);
     transition: transform 0.3s ease;
 }
 
@@ -74,7 +78,8 @@ footer table tr:hover {
     transform: scale(1.05);
 }
 
-.cat-filmes td:nth-child(2),
+
+.cat-filmes td:nth-child(2), /* seleciona uma celula do TD */
 footer table td:nth-child(2) {
     text-align: justify;
     min-width: 280px;
@@ -84,11 +89,11 @@ footer table td:nth-child(2) {
 }
 
 iframe {
-    width: 320px;
-    height: 180px;
+    width: 480px;
+    height: 315px;
     border-radius: 8px;
     border: 1px solid #333333;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.345);
 }
 
 .cat-filmes td:nth-child(4),
@@ -101,18 +106,28 @@ footer table td:nth-child(4) {
 td h3 {
     font-size: 1rem;
     color: #ff4d56;
-    background-color: rgba(229, 9, 20, 0.12);
+    background-color: rgba(231, 16, 27, 0.363);
     padding: 8px 12px;
-    border-radius: 6px;
+    border-radius: 15px;
     white-space: nowrap;
 }
 
 audio {
     width: 210px;
-    height: 36px;
+    height: 100px;
     border-radius: 20px;
 }
 
+footer{
+    background-color: #5C1916 ;
+    border-radius: 35px;
+    font-size: x-large;
+}
+
+footer h2{
+    color: #EAB308 ;
+}
+
 footer table {
-    border-top: 3px solid #e50914;
+    background-color: #1e1e1e;
 }
