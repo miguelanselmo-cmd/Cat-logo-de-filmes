@@ -1,22 +1,118 @@
 @import url(./reset.css);
 
 
-.header{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: #efe1f7;
-    border: 5px solid #dcb5fc;
-    border-radius: 1rem;
-    font-size:x-large;
+.header {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #1f1f1f 0%, #2c1618 100%);
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #e50914;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
 }
 
-.cat-filmes{}
+.header h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
 
-.cat-filmes__cabecalho{}
+.header p{
+    font-size: 1.1rem;
+    color: #b3b3b3;
+}
 
-.cartaz{
+.cat-filmes,
+footer table {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.cat-filmes__cabecalho {
+    background-color: #e50914;
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    padding: 16px 12px;
+    text-align: center;
+}
+
+.cat-filmes td,
+footer table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #333333;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.cat-filmes tbody tr:hover,
+footer table tr:hover {
+    background-color: #262626;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.cartaz {
     width: 350px;
     height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    transition: transform 0.3s ease;
+}
+
+.cartaz:hover {
+    transform: scale(1.05);
+}
+
+.cat-filmes td:nth-child(2),
+footer table td:nth-child(2) {
+    text-align: justify;
+    min-width: 280px;
+    max-width: 380px;
+    font-size: 0.95rem;
+    color: #cccccc;
+}
+
+iframe {
+    width: 320px;
+    height: 180px;
+    border-radius: 8px;
+    border: 1px solid #333333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.cat-filmes td:nth-child(4),
+footer table td:nth-child(4) {
+    font-weight: 500;
+    color: #ffffff;
+    min-width: 150px;
+}
+
+td h3 {
+    font-size: 1rem;
+    color: #ff4d56;
+    background-color: rgba(229, 9, 20, 0.12);
+    padding: 8px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+audio {
+    width: 210px;
+    height: 36px;
+    border-radius: 20px;
+}
+
+footer table {
+    border-top: 3px solid #e50914;
 }
