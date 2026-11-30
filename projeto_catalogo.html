@@ -1,11 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Estudos sobre iFrame e Tabelas aplicados em um projeto de catálogo">
+    <title>Catálogo de Filmes</title>
+    <link rel="stylesheet" href="./src/CSS/design-system.css">
 </head>
 <body>
-    
+    <header class="header">
+        <h1>Filmes em Catálogo</h1>
+        <p>Filmes para você assistir com sua família e amigos</p>
+    </header>
+
+    <table class="cat-filmes">
+        <thead >
+            <tr>
+                <th class="cat-filmes__cabecalho">Cartaz</th>
+                <th class="cat-filmes__cabecalho">Snopse</th>
+                <th class="cat-filmes__cabecalho">Trailer</th>
+                <th class="cat-filmes__cabecalho">Atores</th>
+                <th class="cat-filmes__cabecalho">Data</th>
+                <th class="cat-filmes__cabecalho">Audio</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td><img class="cartaz" src="src\img\Cartaz - A Odisseia.webp" alt="Imagem do cartaz do filme A Odisseia"></td>
+                <td><p>Após o fim da Guerra de Troia, Odisseu (Matt Damon) parte de volta para Ítaca em uma travessia marcada por provações no mar, fúria divina e perigos como o ciclope Polifemo e as sereias. Paralelamente, sua esposa Penélope (Anne Hathaway) lida com pretendentes ambiciosos em Ítaca, enquanto seu filho Telêmaco (Tom Holland) busca notícias do pai e enfrenta conflitos ligados à sucessão do trono.</p></td>
+                <td><iframe width="560" height="315" src="https://www.youtube.com/embed/Y-Dcn-qnnjs?si=eXqbtPKaS_OzAQ5y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                <td>Matt Dammon, Tom Holland, Anne Hathaway, Robert Pattinson</td>
+                <td></td>
+                <td><audio src="./src/AUDIO/Snopse - A Odisseia.mp3" controls></audio></td>
+            </tr>
+            <tr>
+                <td><img class="cartaz" src="./src/img/Cartaz - Socorro!.jpg" alt="Imagem do cartaz do filme Socorro!"></td>
+                <td><p>acompanha Linda Liddle (Rachel McAdams) e seu chefe arrogante Bradley Preston (Dylan O'Brien), que se tornam os únicos sobreviventes de um acidente de avião e ficam presos em uma ilha deserta.</p></td>
+                <td><iframe width="560" height="315" src="https://www.youtube.com/embed/JjoKfyy2tI0?si=lPopP_SLOdRnvxJt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                <td>Rachel McAdams, Dylan O'Brien</td>
+                <td></td>
+                <td><audio src="./src/AUDIO/Snopse - Socorro!.mp3" controls></audio></td>
+            </tr>
+            <tr>
+                <td><img class="cartaz" src="./src/img/Cataz - Devoradores de Estrelas.jpg" alt="Imagem do cataz do filme Devoradores de Estrela"></td>
+                <td>acompanha o professor de ciências Ryland Grace (Ryan Gosling), que desperta sem memória a bordo de uma espaçonave a anos-luz da Terra. Com o retorno gradual de suas lembranças, ele descobre que está em uma missão desesperada rumo ao sistema estelar de Tau Ceti para investigar o "astrófago", uma substância que drena a energia do Sol e ameaça a humanidade de extinção.</td>
+                <td><iframe width="560" height="315" src="https://www.youtube.com/embed/uI1KofmBtYI?si=PDOh-Ach1vy1IcJQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                <td>Ryan Gosling, Sandra Hüller, James Ortiz</td>
+                <td></td>
+                <td><audio src="./src/AUDIO/Snopse - Devoradores de Estrelas.mp3" controls></audio></td>
+            </tr>
+        </tbody>
+    </table>
+
+
 </body>
 </html>
