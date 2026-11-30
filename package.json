@@ -1,0 +1,16 @@
+{
+  "name": "Catalogo-de-filmes",
+  "version": "1.0.0",
+  "description": "Estudos sobre iFrame e Tabelas",
+  "main": "projeto_catalogo.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Catálogo",
+    "Filmes",
+    "display"
+  ],
+  "author": "Miguel Anselmo",
+  "license": "ISC"
+}
