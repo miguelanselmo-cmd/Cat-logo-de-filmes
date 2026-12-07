@@ -4,7 +4,7 @@
 .header {
     text-align: center;
     padding: 30px 20px;
-    background: linear-gradient(135deg, #1f1f1f 0%, #2c1618 100%);
+    background: linear-gradient(#1d1c1c 50%, #313131);
     border-radius: 12px;
     margin-bottom: 30px;
     border-bottom: 3px solid #e50914;
@@ -35,7 +35,7 @@ footer table {
     margin: 0 auto 30px auto;
     border-collapse: collapse;
     background-color: #1e1e1e;
-    border-radius: 10px;
+    border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
 }
