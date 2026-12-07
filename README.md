@@ -4,9 +4,9 @@ Projetos para aplicar em prática os conteúdos em aula sobre tabelas e iFrame. 
 
 # 🎬 Catálogo de Filmes
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Status](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge)
 
 
 ## 1. Sobre o Projeto
