@@ -1,0 +1,137 @@
+@import url(./reset.css);
+@import url(./design-system.css);
+
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(var(--bg-header-grad-start) 50%, var(--bg-header-grad-end));
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--bg-destaque-vermelho);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    height: 190px;
+}
+
+.header h1 {
+    font-size: var(--fonte-title-principal);
+    color: var(--texto-branco);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: var(--fonte-subtitle-header);
+    color: var(--texto-cinza-medio);
+}
+
+body {
+    background-color: var(--bg-body);
+}
+
+.cat-filmes,
+footer table {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    background-color: var(--bg-card-tabela);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.cat-filmes__cabecalho {
+    background-color: var(--bg-destaque-vermelho);
+    color: var(--texto-branco);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: var(--fonte-cabecalho-tabela);
+    letter-spacing: 1px;
+    padding: 16px 12px;
+    text-align: center;
+}
+
+.cat-filmes td,
+footer table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #333333;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.cat-filmes tbody tr:hover,
+footer table tr:hover {
+    background-color: var(--bg-linha-hover);
+    transition: background-color 0.2s ease-in-out;
+}
+
+.cartaz {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.345);
+    transition: transform 0.3s ease;
+}
+
+.cartaz:hover {
+    transform: scale(1.05);
+}
+
+.cat-filmes td:nth-child(2), /* seleciona uma celula do TD */
+footer table td:nth-child(2) {
+    text-align: justify;
+    min-width: 280px;
+    max-width: 380px;
+    font-size: var(--fonte-texto-tabela);
+    color: var(--texto-cinza-claro);
+}
+
+iframe {
+    width: 480px;
+    height: 315px;
+    border-radius: 8px;
+    border: 1px solid #333333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.345);
+}
+
+.cat-filmes td:nth-child(4),
+footer table td:nth-child(4) {
+    font-weight: 500;
+    color: var(--texto-branco);
+    min-width: 150px;
+}
+
+td h3 {
+    font-size: var(--fonte-badge-h3);
+    color: var(--texto-vermelho-destaque);
+    background-color: var(--bg-badge-vermelho);
+    padding: 8px 12px;
+    border-radius: 15px;
+    white-space: nowrap;
+}
+
+audio {
+    width: 295px;
+    height: 75px;
+    border-radius: 20px;
+}
+
+footer {
+    background-color: var(--bg-footer);
+    border-radius: 35px;
+    font-size: var(--fonte-footer);
+}
+
+footer h2 {
+    color: var(--texto-amarelo-footer);
+}
+
+footer table {
+    background-color: var(--bg-card-tabela);
+}

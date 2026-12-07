@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Estudos sobre iFrame e Tabelas aplicados em um projeto de catálogo">
     <title>Catálogo de Filmes</title>
-    <link rel="stylesheet" href="./src/CSS/design-system.css">
+    <link rel="stylesheet" href="./src/CSS/global.css">
 </head>
 <body>
-    <header class="header">
-        <h1>Filmes em Catálogo</h1>
+    <header class="header" >
+        <h1 aria-label="Filmes em Catálogo - Página Inicial">Filmes em Catálogo</h1>
         <p>Filmes para você assistir com sua família e amigos</p>
     </header>
 
-    <table class="cat-filmes">
+    <table class="cat-filmes" aria-labelledby="catalogo-filmes">
         <thead >
             <tr>
                 <th class="cat-filmes__cabecalho">Cartaz</th>
@@ -58,7 +58,7 @@
     </table>
 
     <footer>
-        <table>
+        <table aria-labelledby="filmes-em-destaques">
             <h2>Filme em destaque</h2>
             <tr>
                 <td><img class="cartaz" src="./src/img/Cartaz - Mortal Kombat 2.webp" alt="Imagem do cataz do filme Devoradores de Estrela"></td>
