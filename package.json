@@ -1,15 +1,16 @@
 {
-  "name": "Catalogo-de-filmes",
+  "name": "catalogo-de-filmes",
   "version": "1.0.0",
-  "description": "Estudos sobre iFrame e Tabelas aplicados em um projeto de catálogo",
-  "main": "projeto_catalogo.html",
+  "description": "Página web em HTML para exibição de um catálogo de lançamentos de filmes de 2026.",
+  "main": "projeto_catalogo_xC1d57.html",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "npx serve ."
   },
   "keywords": [
-    "Catálogo",
-    "Filmes",
-    "display"
+    "html",
+    "catalogo",
+    "filmes",
+    "frontend"
   ],
   "author": "Miguel Anselmo",
   "license": "ISC"
